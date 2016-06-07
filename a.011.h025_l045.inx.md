@@ -1,0 +1,18 @@
+# a.011.h025_l045.inx
+
+## Model configuration
+
+## Performance
+256 cores, DT=120
+|Month|Sec       |Hours|
+|-----|----------|-----|
+|1    |2575      |0.72 |
+|12   |2575      |8.6  |
+
+## Experimental cases
+
+|Case|Description|
+|----|-----------|
+|001 |Start case, DT is set to 120 (originally 360); aborted on 0000-10|
+|002 |Added TS_DIF2, UV_VIS4 and MIX_ISO_TS in H file; change VISC4 = 3.5d12 (originally 3.5d11)|
+|003 |Same as 002, but VISC4=3.5d11|
