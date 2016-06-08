@@ -17,3 +17,5 @@
 |001 |Start case, DT is set to 120 (originally 360); aborted on 0000-10|
 |002 |Added TS_DIF2, UV_VIS4 and MIX_ISO_TS in H file; change VISC4 = 3.5d12 (originally 3.5d11)|
 |003 |Same as 002, but VISC4=3.5d11|
+|004 |Truely same as 003, this rerunning is updating for restart in ROMS_run|
+|005 |Same as 004, but turn off LtracerCLM|
