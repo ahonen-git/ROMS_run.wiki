@@ -3,12 +3,11 @@
 ## Model configuration
 
 ## Performance
-256 cores, DT=120
+256 cores, DT=120, using biharmonic, case003
 
-|Month|Sec       |Hours|
+|Month|Secs      |Hours|
 |-----|----------|-----|
-|1    |2575      |0.72 |
-|12   |          |8.6  |
+|12   |377338    |10.3 |
 
 ## Experimental cases
 
